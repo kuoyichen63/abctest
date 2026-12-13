@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a4d4da"/>
+      <stop offset="100%" stop-color="#5d99ab"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ea7d53"/>
+      <stop offset="100%" stop-color="#c95832"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#sea)"/>
+  <!-- Hex Island Base -->
+  <polygon points="32,12 52,23 52,43 32,54 12,43 12,23" fill="#e4d6c3"/>
+  <polygon points="32,10 50,20 50,40 32,50 14,40 14,20" fill="#a3c485"/>
+  <!-- Cute Clay Building -->
+  <rect x="22" y="27" width="20" height="14" rx="2.5" fill="#fff8f4"/>
+  <polygon points="32,17 45,28 19,28" fill="url(#roof)"/>
+  <!-- Warm Glowing Windows -->
+  <rect x="26" y="31" width="4.5" height="5" rx="1" fill="#fcea8b"/>
+  <rect x="33.5" y="31" width="4.5" height="5" rx="1" fill="#fcea8b"/>
+  <!-- Little Tree -->
+  <circle cx="44" cy="36" r="4.5" fill="#728f5f"/>
+  <rect x="43" y="39.5" width="2" height="3.5" rx="0.8" fill="#8b6244"/>
+</svg>
